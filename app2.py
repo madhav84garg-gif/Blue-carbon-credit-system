@@ -227,14 +227,4 @@ if bc.is_chain_valid():
 else:
     st.error("Blockchain integrity FAILED ❌ — ledger tampered")
 
-# ---------- Small Help / Demo Script ----------
-st.markdown("---")
-st.header("🚀 Demo Script (what to show judges)")
-st.markdown("""
-1. Click **Register & Tokenize Project** — add *Mangrove Restoration* with 100 credits and upload example MRV file (or leave blank).
-2. Show the MRV hash stored in project entry → explain this is proof of submitted MRV and its hash is immutably recorded on the blockchain.
-3. Go to **Marketplace** and make **Industry A** buy 40 credits. Show tokens transferred and blockchain block for the transfer.
-4. Show **Balances** and the **bar chart**.
-5. Expand a ledger block and show hashes to prove immutability.
-6. Explain future work: replace simulation with real smart contracts (Solidity), integrate third-party verifiers for MRV, and build trading/exchange features.
-""")
+
